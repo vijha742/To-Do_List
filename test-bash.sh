@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Start a new tmux session
-tmux new-session -d -s mysession
+tmux new-session -d -s taskmanager
 
 # Split the window into panes
 tmux split-window -v
@@ -27,4 +27,4 @@ tmux send-keys "figlet -t -c -f big ...Welcome to Task Manager" C-m
 # tmux send-keys "nano" C-m
 tmux select-pane -t 3
 # Attach to the session
-tmux attach-session -t mysession
+tmux attach-session -t taskmanager
